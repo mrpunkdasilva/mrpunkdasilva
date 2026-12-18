@@ -22,8 +22,9 @@ Beyond code, I write about JavaScript internals, prototypal inheritance, and ope
 
 ## Now
 
-- **Software Architecture** — Clean Architecture, SOLID, and scalable frontend structures.
+- **Software Architecture** — Multitenancy, CQRS, Clean Architecture, and SOLID.
 - **Frontend Engineering** — Performance, design systems, and accessibility in React/Next.js.
+- **AWS** — Cloud fundamentals for deployment, scalability, and frontend delivery.
 - **Algorithms & Data Structures** — Problem-solving fundamentals and complexity trade-offs.
 
 ## Featured Projects
